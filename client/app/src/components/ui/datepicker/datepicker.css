@@ -1,0 +1,5 @@
+
+.flatpickr-calendar{
+   z-index: inherit !important;
+   overflow: hidden !important;
+}

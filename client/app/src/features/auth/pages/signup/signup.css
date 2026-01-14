@@ -1,0 +1,17 @@
+label,input{
+display: block;
+
+}
+input{
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+
+label input:focus{
+    color: aqua;
+}
+
+form input{
+    padding: 8px 18px;
+}

@@ -1,0 +1,20 @@
+
+.dashboardlink.active {
+  color: purple;
+}
+
+.searchlink.active{
+    color: rgb(22, 22, 198);
+}
+
+.newlist.active{
+    color: cadetblue;
+}
+
+.profile.active{
+    color: chocolate;
+}
+
+.more.active{
+    color: gold;
+}
